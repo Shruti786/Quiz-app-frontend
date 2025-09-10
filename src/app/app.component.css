@@ -1,0 +1,8 @@
+.app-title {
+  text-align: center;
+  font-family: 'Comic Sans MS', cursive, sans-serif; /* Example font */
+  font-size: 3rem;
+  color: #007bff; /* Optional: change text color */
+  margin-top: 20px;
+  margin-bottom: 40px;
+}

@@ -1,0 +1,18 @@
+<div>
+  <button (click)="loadQuiz()" *ngIf="!questions.length">Start Quiz</button>
+
+  <form *ngIf="questions.length > 0 && !submitted">
+    <div *ngFor="let question of questions">
+      <h3>{{ question.question_title }}</h3>
+      <label><input type="radio" [(ngModel)]="userResponses[question.id]" name="{{question.id}}" [value]="question.option1"> {{ question.option1 }}</label><br>
+      <label><input type="radio" [(ngModel)]="userResponses[question.id]" name="{{question.id}}" [value]="question.option2"> {{ question.option2 }}</label><br>
+      <label><input type="radio" [(ngModel)]="userResponses[question.id]" name="{{question.id}}" [value]="question.option3"> {{ question.option3 }}</label><br>
+    </div>
+    <button type="button" (click)="submit()">Submit</button>
+  </form>
+
+  <div *ngIf="submitted">
+    <h2>Your score: {{ score }}</h2>
+    <button (click)="loadQuiz()">Retry</button>
+  </div>
+</div>

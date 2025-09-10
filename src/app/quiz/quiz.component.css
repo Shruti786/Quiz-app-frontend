@@ -1,0 +1,68 @@
+/* Container styling */
+div {
+  max-width: 600px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Question styling */
+h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Options styling */
+label {
+  display: block;
+  background: white;
+  border: 1px solid #ddd;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+label:hover {
+  background-color: #e6f7ff;
+}
+
+/* Radio button appearance */
+input[type="radio"] {
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Buttons styling */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Score display */
+h2 {
+  text-align: center;
+  color: #28a745;
+  margin-top: 30px;
+}
+
+/* Disable button while loading to prevent multiple clicks */
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
